@@ -30,7 +30,7 @@ Here's the recommended procedure:
    (The path might look similar to
    "C:\Program Files\Eclipse Adoptium\jdk-21.0.3.7-hotspot"
    or "/usr/lib/jvm/java-21-openjdk-amd64/" or
-   "/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home".)
+   "/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home" .)
 .. using Bash or Zsh: `export JAVA_HOME="` *path to installation* `"`
 .. using https://fishshell.com/[Fish]: `set -g JAVA_HOME "` *path to installation* `"`
 .. using Windows Command Prompt: `set JAVA_HOME="` *path to installation* `"`
@@ -86,7 +86,8 @@ you can install them to your local Maven repository.
   with an absolute path to your extracted directory (2 places).
 . https://docs.antora.org/antora/latest/install-and-run-quickstart/#install-nodejs[Install Node.js]
 . Install Antora: `npm i -D -E antora`
-. Run Antora: `npx antora docs/playbook.yml`
+. Run Antora:
+.. `npx antora docs/playbook.yml`
 
 After a successful build,
 your local copy of the site will be found in the "docs/build/site" directory.
