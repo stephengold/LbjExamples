@@ -56,7 +56,7 @@ Here's the recommended procedure:
 . Install the Android build script:
 .. using Bash or Fish or PowerShell or Zsh: `cp android.gradle build.gradle`
 .. using Windows Command Prompt: `copy android.gradle build.gradle`
-. Run the Gradle wrapper on the Android build script:
+. Run the https://gradle.org[Gradle] wrapper on the Android build script:
 .. using Bash or Fish or PowerShell or Zsh: `./gradlew build`
 .. using Windows Command Prompt: `.\gradlew build`
 
