@@ -81,14 +81,14 @@ jobs:
       - run: ./gradlew :apps:HelloVehicle0 --console=plain --stacktrace
         shell: bash
 
-  Java26-MacOSX64:
+  Java27-MacOSX64:
     if: contains(toJson(github.event.commits), '[ci skip] ') == false
     runs-on: macos-26-intel
     steps:
       - uses: actions/setup-java@v6
         with:
           distribution: 'liberica'
-          java-version: 26
+          java-version: '27'
       - uses: actions/checkout@v7
       - uses: gradle/actions/setup-gradle@v6
       - run: ./gradlew build javadoc install --console=plain --stacktrace
